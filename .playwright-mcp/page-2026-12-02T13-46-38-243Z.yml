@@ -1,0 +1,17 @@
+- generic [ref=e339]:
+  - generic [ref=e340]: Swag Labs
+  - main [ref=e341]:
+    - form "Login" [ref=e345]:
+      - textbox "Username" [ref=e347]: locked_out_user
+      - textbox "Password" [ref=e349]: secret_sauce
+      - alert [ref=e362]:
+        - button "Dismiss error" [ref=e363] [cursor=pointer]
+        - text: "Epic sadface: Sorry, this user has been locked out."
+      - button "Login" [active] [ref=e351] [cursor=pointer]
+    - generic [ref=e353]:
+      - generic [ref=e354]:
+        - heading "Accepted usernames are:" [level=4] [ref=e355]
+        - text: standard_userlocked_out_userproblem_userperformance_glitch_usererror_uservisual_user
+      - generic [ref=e356]:
+        - heading "Password for all users:" [level=4] [ref=e357]
+        - text: secret_sauce
